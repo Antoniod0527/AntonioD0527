@@ -16,11 +16,11 @@ Looking for Summer 2027 internships in security, software, or systems engineerin
 
 **Hardware / music**
 - [raspberry-pi-projects](https://github.com/Antoniod0527/raspberry-pi-projects): a Pi that listens to my DJ mixer and fires lasers and pars through QLC+, and a Pi DJ setup
-- I also DJ and produce as D'ARKROOT ([darkroot.netlify.app](https://darkroot.netlify.app))
+- I also DJ and produce as D'ARKROOT ([darkroot.pages.dev](https://darkroot.pages.dev))
 
 **Software**
 - [salvatore-booking-bot](https://github.com/Antoniod0527/salvatore-booking-bot): banquet booking chatbot for my family's restaurant. React, Express, GPT-4o mini, and it books straight onto Google Calendar and Sheets
-- [SETKIT](https://getsetkit.netlify.app): press kit builder for DJs, waitlist is live
+- [SETKIT](https://getsetkit.pages.dev): press kit builder for DJs, waitlist is live
 - Pi Kappa Alpha merch store: Next.js, Supabase, and Stripe checkout
 
 ### what I use
